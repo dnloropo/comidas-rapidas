@@ -1,0 +1,167 @@
+/* ======================================= */
+/* ESTILOS PERSONALIZADOS                  */
+/* El Rincón del Sabor — Comidas Rápidas   */
+/* ======================================= */
+
+/* ---- TIPOGRAFÍA GENERAL ---- */
+/* Importamos la fuente Poppins de Google Fonts para un look moderno */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Aplicamos Poppins a todo el documento */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ---- HERO SECTION ---- */
+/* Sección principal con imagen de fondo grande */
+.hero-section {
+    /* Altura mínima: ocupa toda la pantalla */
+    min-height: 100vh;
+
+    /* Imagen de fondo (hamburguesa desde Unsplash) */
+    background-image: url('https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=1920&h=1080&fit=crop');
+
+    /* La imagen cubre todo el contenedor sin distorsionarse */
+    background-size: cover;
+
+    /* Centrada tanto horizontal como verticalmente */
+    background-position: center;
+
+    /* La imagen no se mueve al hacer scroll (efecto parallax suave) */
+    background-attachment: fixed;
+
+    /* Posición relativa para que la capa oscura se posicione sobre ella */
+    position: relative;
+}
+
+/* Capa oscura semitransparente encima de la imagen del hero */
+/* Esto hace que el texto blanco sea legible sobre la foto */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Negro con 60% de opacidad */
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* ---- TARJETAS DEL MENÚ ---- */
+/* Efecto hover: la tarjeta sube un poco y la sombra crece */
+.menu-card {
+    /* Transición suave de 0.3 segundos */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* Bordes redondeados */
+    border-radius: 1rem;
+
+    /* Sin borde visible */
+    border: none;
+
+    /* Que el contenido no se salga de los bordes redondeados */
+    overflow: hidden;
+}
+
+/* Al pasar el mouse sobre una tarjeta */
+.menu-card:hover {
+    /* Sube 8px hacia arriba */
+    transform: translateY(-8px);
+
+    /* Sombra más grande y pronunciada */
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Las imágenes dentro de las tarjetas tienen altura fija */
+.menu-card .card-img-top {
+    /* Altura fija para que todas las tarjetas sean iguales */
+    height: 220px;
+
+    /* La imagen se recorta para llenar el espacio sin distorsionarse */
+    object-fit: cover;
+}
+
+/* ---- TARJETAS DE PROMOCIONES ---- */
+/* Fondo con gradiente de rojo/naranja para las promos */
+.promo-card {
+    /* Gradiente diagonal de naranja oscuro a rojo */
+    background: linear-gradient(135deg, #e65100, #bf360c);
+
+    /* Transición suave para el efecto hover */
+    transition: transform 0.3s ease;
+}
+
+/* Al pasar el mouse, la promo escala un poco (efecto zoom) */
+.promo-card:hover {
+    transform: scale(1.03);
+}
+
+/* ---- BOTONES ---- */
+/* Los botones warning (amarillos) de Bootstrap tienen texto oscuro */
+.btn-warning {
+    /* Texto negro para buen contraste sobre amarillo */
+    color: #212529;
+}
+
+/* Los botones outline-warning cambian de fondo al hacer hover */
+.btn-outline-warning:hover {
+    color: #212529;
+}
+
+/* ---- SECCIÓN NOSOTROS ---- */
+/* La imagen de la sección "nosotros" tiene bordes redondeados extra */
+#nosotros img {
+    border-radius: 1.5rem;
+}
+
+/* ---- FORMULARIO DE CONTACTO ---- */
+/* Los inputs del formulario tienen bordes redondeados */
+#contacto .form-control {
+    border-radius: 0.75rem;
+}
+
+/* Cuando un input está enfocado (seleccionado), el borde se pone amarillo */
+#contacto .form-control:focus {
+    border-color: #ffc107;
+    /* Sombra amarilla suave alrededor del input activo */
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+/* ---- FOOTER ---- */
+/* Los enlaces del footer no tienen subrayado */
+footer a {
+    text-decoration: none;
+}
+
+/* Al pasar el mouse sobre un ícono de red social, se pone amarillo */
+footer a:hover {
+    color: #ffc107 !important;
+}
+
+/* ---- SCROLL SUAVE ---- */
+/* Cuando se hace click en un enlace de ancla (#menu, #contacto, etc.) */
+/* el navegador hace scroll de forma suave en vez de saltar */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ---- RESPONSIVE ---- */
+/* Ajustes para pantallas pequeñas (menos de 768px) */
+@media (max-width: 768px) {
+    /* En móvil, el hero es más pequeño (70% de la pantalla) */
+    .hero-section {
+        min-height: 70vh;
+
+        /* Desactivamos el parallax en móvil porque puede verse raro */
+        background-attachment: scroll;
+    }
+
+    /* El título del hero se reduce en móvil */
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    /* Las imágenes de las tarjetas son más bajas en móvil */
+    .menu-card .card-img-top {
+        height: 180px;
+    }
+}

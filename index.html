@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>🍔 El Rincón del Sabor — Comidas Rápidas</title>
+
+    <!-- Bootstrap 6 Alpha 2 — CSS desde CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Bootstrap (para íconos decorativos) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Nuestro archivo de estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================== -->
+    <!-- NAVBAR — Barra de navegación   -->
+    <!-- ============================== -->
+    <!-- Barra fija arriba con fondo oscuro y enlaces de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <!-- Logo / Nombre del restaurante -->
+            <a class="navbar-brand fw-bold" href="#">
+                <!-- Ícono de fuego + nombre -->
+                <i class="bi bi-fire"></i> El Rincón del Sabor
+            </a>
+
+            <!-- Botón hamburguesa para pantallas pequeñas -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Enlaces del menú (se colapsan en móvil) -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <!-- ms-auto empuja los links a la derecha -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menú</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#promos">Promos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================== -->
+    <!-- HERO — Sección principal       -->
+    <!-- ============================== -->
+    <!-- Sección grande de bienvenida con fondo de imagen y texto centrado -->
+    <section id="inicio" class="hero-section d-flex align-items-center justify-content-center text-center text-white">
+        <!-- Capa oscura semitransparente encima de la imagen de fondo -->
+        <div class="hero-overlay"></div>
+
+        <!-- Contenido del hero (por encima de la capa oscura) -->
+        <div class="container position-relative">
+            <h1 class="display-3 fw-bold mb-3">
+                <!-- Título grande con emoji -->
+                🍔 Sabor que enamora
+            </h1>
+            <p class="lead mb-4">
+                <!-- Subtítulo descriptivo -->
+                Las mejores hamburguesas, perros calientes y comida rápida de la ciudad.
+                <br>¡Pide ya y disfruta!
+            </p>
+            <!-- Botón principal que lleva a la sección del menú -->
+            <a href="#menu" class="btn btn-warning btn-lg fw-bold px-5">
+                <i class="bi bi-cart-fill"></i> Ver Menú
+            </a>
+        </div>
+    </section>
+
+    <!-- ============================== -->
+    <!-- MENÚ — Tarjetas de productos   -->
+    <!-- ============================== -->
+    <!-- Sección con las tarjetas de cada producto -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <!-- Título de la sección centrado -->
+            <h2 class="text-center fw-bold mb-2">🍟 Nuestro Menú</h2>
+            <p class="text-center text-muted mb-5">Elige tu favorito, ¡todo es delicioso!</p>
+
+            <!-- Grid de tarjetas: 1 columna en móvil, 2 en tablet, 3 en desktop -->
+            <div class="row g-4">
+
+                <!-- PRODUCTO 1: Hamburguesa Clásica -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 shadow-sm">
+                        <!-- Imagen del producto (desde Unsplash, gratis) -->
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop"
+                             class="card-img-top" alt="Hamburguesa clásica">
+                        <div class="card-body d-flex flex-column">
+                            <!-- Nombre del producto -->
+                            <h5 class="card-title fw-bold">🍔 Hamburguesa Clásica</h5>
+                            <!-- Descripción -->
+                            <p class="card-text text-muted">
+                                Carne a la parrilla, queso cheddar, lechuga, tomate y nuestra salsa secreta.
+                            </p>
+                            <!-- mt-auto empuja el precio y botón hacia abajo -->
+                            <div class="mt-auto">
+                                <!-- Precio resaltado -->
+                                <p class="fs-4 fw-bold text-warning mb-2">$18.900</p>
+                                <!-- Botón de pedir -->
+                                <button class="btn btn-outline-warning w-100">
+                                    <i class="bi bi-bag-plus"></i> Pedir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 2: Perro Caliente -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1612392062126-5cc76074df9c?w=600&h=400&fit=crop"
+                             class="card-img-top" alt="Perro caliente">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">🌭 Perro Caliente Especial</h5>
+                            <p class="card-text text-muted">
+                                Salchicha premium con queso derretido, cebolla crispy y salsas de la casa.
+                            </p>
+                            <div class="mt-auto">
+                                <p class="fs-4 fw-bold text-warning mb-2">$12.500</p>
+                                <button class="btn btn-outline-warning w-100">
+                                    <i class="bi bi-bag-plus"></i> Pedir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 3: Papas Locas -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&h=400&fit=crop"
+                             class="card-img-top" alt="Papas fritas cargadas">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">🍟 Papas Locas</h5>
+                            <p class="card-text text-muted">
+                                Papas fritas cargadas con queso, tocineta, jalapeño y crema agria.
+                            </p>
+                            <div class="mt-auto">
+                                <p class="fs-4 fw-bold text-warning mb-2">$14.200</p>
+                                <button class="btn btn-outline-warning w-100">
+                                    <i class="bi bi-bag-plus"></i> Pedir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 4: Alitas BBQ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600&h=400&fit=crop"
+                             class="card-img-top" alt="Alitas de pollo BBQ">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">🍗 Alitas BBQ</h5>
+                            <p class="card-text text-muted">
+                                12 alitas bañadas en salsa BBQ ahumada. Crujientes por fuera, jugosas por dentro.
+                            </p>
+                            <div class="mt-auto">
+                                <p class="fs-4 fw-bold text-warning mb-2">$22.000</p>
+                                <button class="btn btn-outline-warning w-100">
+                                    <i class="bi bi-bag-plus"></i> Pedir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 5: Wrap de Pollo -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600&h=400&fit=crop"
+                             class="card-img-top" alt="Wrap de pollo">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">🌯 Wrap de Pollo</h5>
+                            <p class="card-text text-muted">
+                                Tortilla de trigo con pollo grillado, vegetales frescos y aderezo ranch.
+                            </p>
+                            <div class="mt-auto">
+                                <p class="fs-4 fw-bold text-warning mb-2">$16.800</p>
+                                <button class="btn btn-outline-warning w-100">
+                                    <i class="bi bi-bag-plus"></i> Pedir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 6: Combo Familiar -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card menu-card h-100 shadow-sm">
+                        <!-- Badge de "Popular" encima de la tarjeta -->
+                        <span class="badge bg-danger position-absolute top-0 end-0 m-2 fs-6">
+                            🔥 Popular
+                        </span>
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600&h=400&fit=crop"
+                             class="card-img-top" alt="Combo familiar">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">👨‍👩‍👧‍👦 Combo Familiar</h5>
+                            <p class="card-text text-muted">
+                                4 hamburguesas + papas grandes + 4 bebidas. ¡Ideal para compartir!
+                            </p>
+                            <div class="mt-auto">
+                                <p class="fs-4 fw-bold text-warning mb-2">$59.900</p>
+                                <button class="btn btn-warning w-100 fw-bold">
+                                    <i class="bi bi-bag-plus"></i> ¡Lo quiero!
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- Fin del row de productos -->
+        </div>
+    </section>
+
+    <!-- ============================== -->
+    <!-- PROMOS — Sección de promociones -->
+    <!-- ============================== -->
+    <!-- Fondo oscuro para hacer contraste con la sección de menú -->
+    <section id="promos" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">🎉 Promociones</h2>
+
+            <!-- Grid de 2 columnas en desktop -->
+            <div class="row g-4">
+
+                <!-- Promo 1: 2x1 en hamburguesas -->
+                <div class="col-md-6">
+                    <div class="promo-card p-4 rounded-4 text-center">
+                        <h3 class="fw-bold">2x1 en Hamburguesas</h3>
+                        <p class="fs-5">Todos los martes. Paga una, llévate dos. 🍔🍔</p>
+                        <span class="badge bg-warning text-dark fs-6 px-3 py-2">Solo martes</span>
+                    </div>
+                </div>
+
+                <!-- Promo 2: Combo almuerzo -->
+                <div class="col-md-6">
+                    <div class="promo-card p-4 rounded-4 text-center">
+                        <h3 class="fw-bold">Combo Almuerzo $15.000</h3>
+                        <p class="fs-5">Hamburguesa + papas + bebida. De lunes a viernes, 12-3pm. 🕐</p>
+                        <span class="badge bg-warning text-dark fs-6 px-3 py-2">Lun - Vie</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================== -->
+    <!-- NOSOTROS — Historia / Sobre    -->
+    <!-- ============================== -->
+    <section id="nosotros" class="py-5">
+        <div class="container">
+            <!-- Fila con texto a la izquierda e imagen a la derecha -->
+            <div class="row align-items-center g-4">
+
+                <!-- Columna de texto -->
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">🏠 Sobre Nosotros</h2>
+                    <p class="fs-5 text-muted">
+                        Somos <strong>El Rincón del Sabor</strong>, un restaurante de comida rápida
+                        nacido en el corazón de la ciudad. Desde 2018 preparamos hamburguesas,
+                        perros y más con ingredientes frescos y mucho amor.
+                    </p>
+                    <p class="fs-5 text-muted">
+                        Nuestro secreto: salsas caseras, pan artesanal y carne 100% de res.
+                        ¡Ven y pruébalo tú mismo!
+                    </p>
+                    <!-- Lista de puntos fuertes con íconos -->
+                    <ul class="list-unstyled fs-5">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Ingredientes frescos del día</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Salsas 100% caseras</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Domicilios rápidos</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Abiertos 7 días a la semana</li>
+                    </ul>
+                </div>
+
+                <!-- Columna de imagen -->
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=450&fit=crop"
+                         class="img-fluid rounded-4 shadow" alt="Interior del restaurante">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================== -->
+    <!-- CONTACTO — Formulario          -->
+    <!-- ============================== -->
+    <!-- Fondo gris claro para diferenciar -->
+    <section id="contacto" class="py-5 bg-body-secondary">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2">📞 Contáctanos</h2>
+            <p class="text-center text-muted mb-5">¿Dudas, pedidos especiales o catering? Escríbenos.</p>
+
+            <!-- Fila centrada con formulario de máximo 8 columnas -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Formulario de contacto (no envía datos, es solo maqueta) -->
+                    <form class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+
+                        <!-- Campo: Nombre -->
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label fw-bold">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo">
+                        </div>
+
+                        <!-- Campo: Teléfono -->
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label fw-bold">Teléfono</label>
+                            <input type="tel" class="form-control" id="telefono" placeholder="300 123 4567">
+                        </div>
+
+                        <!-- Campo: Mensaje -->
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" placeholder="¿Qué necesitas?"></textarea>
+                        </div>
+
+                        <!-- Botón de envío -->
+                        <button type="submit" class="btn btn-warning w-100 fw-bold btn-lg">
+                            <i class="bi bi-send"></i> Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================== -->
+    <!-- FOOTER — Pie de página         -->
+    <!-- ============================== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row text-center text-md-start">
+
+                <!-- Columna 1: Info del restaurante -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold"><i class="bi bi-fire"></i> El Rincón del Sabor</h5>
+                    <p class="text-white-50">La mejor comida rápida desde 2018. Sabor, calidad y rapidez.</p>
+                </div>
+
+                <!-- Columna 2: Horarios -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">🕐 Horarios</h5>
+                    <p class="text-white-50 mb-1">Lunes a Viernes: 11am - 10pm</p>
+                    <p class="text-white-50">Sábados y Domingos: 12pm - 11pm</p>
+                </div>
+
+                <!-- Columna 3: Redes sociales (íconos) -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold">📱 Síguenos</h5>
+                    <!-- Íconos de redes sociales con enlaces ficticios -->
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-tiktok"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Línea divisoria y copyright -->
+            <hr class="border-secondary">
+            <p class="text-center text-white-50 mb-0">
+                &copy; 2026 El Rincón del Sabor — Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 6 Alpha 2 — JavaScript desde CDN (necesario para el navbar responsive) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
